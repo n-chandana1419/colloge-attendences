@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Attendance Portal v1.0</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>College Attendance Management</h1>
+      <span class="badge" id="versionTag">Version 1.0</span>
+    </header>
+
+    <form id="attendanceForm" class="form-row">
+      <input type="text" id="rollNo" placeholder="Roll Number (e.g., Y23AIT401)" required>
+      <input type="text" id="studentName" placeholder="Student Name" required>
+      <select id="status">
+        <option value="Present">Present</option>
+        <option value="Absent">Absent</option>
+      </select>
+      <button type="submit">Add Record</button>
+    </form>
+
+    <div class="summary">
+      <p>Total Students: <strong id="totalCount">0</strong></p>
+      <p>Present: <strong id="presentCount">0</strong></p>
+      <p>Absent: <strong id="absentCount">0</strong></p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Roll No</th>
+          <th>Student Name</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="attendanceBody"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
